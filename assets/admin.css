@@ -1,0 +1,8 @@
+.afd .afd-form { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 8px 0; }
+.afd .afd-form input[maxlength="3"] { width: 90px; text-transform: uppercase; }
+.afd .afd-actions { display: flex; gap: 8px; align-items: center; }
+.afd .afd-actions form { margin: 0; }
+.afd .afd-good { color: #008a20; font-weight: 600; }
+.afd tr.afd-past td { color: #a7aaad; }
+.afd .afd-card { background: #fff; border: 1px solid #dcdcde; border-radius: 8px; padding: 14px; margin: 12px 0; }
+.afd .afd-msg { margin: 0; white-space: pre-wrap; font-size: 12px; }
