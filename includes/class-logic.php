@@ -35,7 +35,15 @@ class Logic {
 
 	/** "ek585, EK241" -> "EK585,EK241" or '' when invalid */
 	public static function clean_flights( $raw ) {
-		$parts = array_filter( array_map( 'trim', explode( ',', strtoupper( (string) $raw ) ) ) );
+		// "MH 197, mh196" -> MH197,MH196 (people often type a space inside the number)
+		$parts = array_filter(
+			array_map(
+				function ( $p ) {
+					return preg_replace( '/\s+/', '', $p );
+				},
+				explode( ',', strtoupper( (string) $raw ) )
+			)
+		);
 		foreach ( $parts as $p ) {
 			if ( ! preg_match( '/^[A-Z0-9]{2}\d{1,4}$/', $p ) ) {
 				return '';
