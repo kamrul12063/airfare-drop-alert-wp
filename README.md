@@ -1,7 +1,17 @@
 # Airfare Drop Alert: WordPress plugin ✈️
 
+[![tests](https://github.com/kamrul12063/airfare-drop-alert-wp/actions/workflows/tests.yml/badge.svg)](https://github.com/kamrul12063/airfare-drop-alert-wp/actions/workflows/tests.yml) ![PHP](https://img.shields.io/badge/PHP-7.4%20%7C%208.3-777BB4?logo=php&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-plugin-21759B?logo=wordpress&logoColor=white) ![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
+
 WordPress backend for [airfare-drop-alert](https://github.com/kamrul12063/airfare-drop-alert),
 built for a **travel agency** that tracks many customers' tickets.
+
+## Screenshots
+
+| Tickets | Price history |
+| --- | --- |
+| ![Tickets](docs/tickets.jpg) | ![Price history](docs/price-history.jpg) |
+
+*Test run on WordPress 7.1: the DAC→YYZ ticket dropped below the price paid; net saving after the change fee is 101 USD.*
 
 ## Features
 
